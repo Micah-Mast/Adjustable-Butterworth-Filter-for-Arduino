@@ -1,0 +1,1 @@
+Butterworth.c is intended to be run on an Arduino Uno which can be easily monitored with the serial plotter. Simply replace Arduino.h with Stdio.h and add a main function to run the setup and loop functions and it will compile with gcc without much issue.
